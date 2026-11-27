@@ -1,4 +1,4 @@
-<img width="2048" height="2048" alt="klyra-logo" src="https://github.com/user-attachments/assets/c5311689-38e0-4921-90b5-2b3b098cb69c" /># Klyra AI 
+<img width="90" height="80" alt="klyra-logo" src="https://github.com/user-attachments/assets/c5311689-38e0-4921-90b5-2b3b098cb69c" /># Klyra AI 
 
 Klyra AI is a full-stack retrieval-augmented generation (RAG) knowledge assistant. It lets users upload PDF documents, ask context-aware questions, and continue conversations with source references.
 
